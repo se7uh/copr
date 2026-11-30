@@ -13,7 +13,7 @@
 %undefine _auto_set_build_flags
 
 Name:           heronite
-Version:        1.8.0
+Version:        2.0.0
 Release:        1%{?dist}
 Summary:        Fast native game launcher for Steam, Epic, GOG, emulators and more
 
@@ -121,5 +121,11 @@ appstreamcli validate --no-net %{buildroot}%{_metainfodir}/app.heronite.Heronite
 %{_bindir}/heronite-epic-login
 
 %changelog
+* Mon Nov 30 2026 boobaa <xenialv7@gmail.com> - 2.0.0-1
+- Update to 2.0.0
+- Add community add-ons, desktop themes, and shareable console themes
+- Add native Eden emulation, Steam ROM Manager import, and emulator trophies
+- Add Lutris/Bottles/Faugus migration and overlay media controls
+
 * Mon Nov 23 2026 boobaa <xenialv7@gmail.com> - 1.8.0-1
 - Initial package for Fedora COPR
