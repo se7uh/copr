@@ -15,7 +15,7 @@
 # is the way to update.
 
 Name:           dbdelve
-Version:        0.7.3
+Version:        0.8.0
 Release:        1%{?dist}
 Summary:        Fast, native, multi-engine database client
 
@@ -111,5 +111,10 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/icons/hicolor/*/apps/%{name}.png
 
 %changelog
+* Mon Nov 30 2026 boobaa <xenialv7@gmail.com> - 0.8.0-1
+- Update to 0.8.0
+- Multi-connection explorer sidebar, file-backed query tabs, and schema SQL export
+- Add Draft editing modes and live user theme reloading
+
 * Sun Nov 22 2026 boobaa <xenialv7@gmail.com> - 0.7.3-1
 - Initial package for Fedora COPR
