@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           floorp
-Version:        12.21.2
+Version:        12.21.3
 Release:        1%{?dist}
 Summary:        Floorp Web Browser
 
@@ -116,6 +116,11 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/icons/hicolor/*/apps/%{name}.png
 
 %changelog
+* Mon Nov 30 2026 boobaa <xenialv7@gmail.com> - 12.21.3-1
+- Update to 12.21.3
+- Rebased on Firefox 161.0 runtime
+- Rebuild workspace backup as v2 and fix sidebar/tab/gesture/PWA issues
+
 * Sat Nov 14 2026 boobaa <xenialv7@gmail.com> - 12.21.2-1
 - Update to 12.21.2
 - Rebased on Firefox 160
