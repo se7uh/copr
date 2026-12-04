@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           lazygit
-Version:        0.66.3
+Version:        0.67.0
 Release:        1%{?dist}
 Summary:        Simple terminal UI for git commands
 
@@ -44,6 +44,12 @@ install -D -p -m 0755 lazygit %{buildroot}%{_bindir}/%{name}
 %{_bindir}/%{name}
 
 %changelog
+* Fri Dec 04 2026 boobaa <xenialv7@gmail.com> - 0.67.0-1
+- Update to 0.67.0
+- Improve bisecting, stacked branch navigation, and git am / squash merge handling
+- Support horizontal mouse wheel scrolling, draggable side panels, and detached HEAD display
+- Performance improvements for large file lists, search results, and long diffs
+
 * Sun Nov 08 2026 boobaa <xenialv7@gmail.com> - 0.66.3-1
 - Update to 0.66.3
 - Fix removing a submodule in a linked worktree breaking the submodule in the main worktree
