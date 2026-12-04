@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           floorp
-Version:        12.21.3
+Version:        12.21.4
 Release:        1%{?dist}
 Summary:        Floorp Web Browser
 
@@ -116,6 +116,11 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/icons/hicolor/*/apps/%{name}.png
 
 %changelog
+* Fri Dec 04 2026 boobaa <xenialv7@gmail.com> - 12.21.4-1
+- Update to 12.21.4
+- Add remote notification infobar system and improve dark infobar contrast
+- Fix collapsing native tab groups with Split View active
+
 * Mon Nov 30 2026 boobaa <xenialv7@gmail.com> - 12.21.3-1
 - Update to 12.21.3
 - Rebased on Firefox 161.0 runtime
