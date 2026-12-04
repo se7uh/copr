@@ -13,7 +13,7 @@
 %global __requires_exclude_from ^%{_libdir}/%{name}/.*$
 
 Name:           anki-bin
-Version:        26.09.4
+Version:        26.09.5
 Release:        1%{?dist}
 Summary:        Powerful, intelligent flash cards (precompiled binary release)
 
@@ -117,6 +117,10 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/anki.desktop
 %{_mandir}/man1/anki.1*
 
 %changelog
+* Fri Dec 04 2026 boobaa <xenialv7@gmail.com> - 26.09.5-1
+- Update to 26.09.5
+- Security fix: warn when clicking links with dangerous URL schemes in shared deck popups (GHSA-3rcg-pf7w-gcx9)
+
 * Thu Nov 05 2026 boobaa <xenialv7@gmail.com> - 26.09.4-1
 - Update to 26.09.4
 - Fix arbitrary code execution vulnerability via shared deck iframes (GHSA-j9v5-m549-cg6c)
