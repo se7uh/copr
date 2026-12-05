@@ -13,7 +13,7 @@
 %undefine _auto_set_build_flags
 
 Name:           heronite
-Version:        2.0.0
+Version:        2.1.0
 Release:        1%{?dist}
 Summary:        Fast native game launcher for Steam, Epic, GOG, emulators and more
 
@@ -57,7 +57,8 @@ Requires:       hicolor-icon-theme
 Recommends:     %{name}-epic-login%{?_isa} = %{version}-%{release}
 Recommends:     mesa-vulkan-drivers
 Recommends:     xdg-utils
-# Runs games in the sandbox; without it the sandbox says so.
+# Runs games and the extension host in the sandbox; without it the sandbox
+# says so.
 Recommends:     bubblewrap
 
 %description
@@ -83,13 +84,16 @@ so that WebKitGTK stays optional.
 
 %build
 export CARGO_HOME="$PWD/.cargo-home"
-cargo build --release --locked -p heronite -p heronite-epic-login
+cargo build --release --locked -p heronite -p heronite-epic-login -p heronite-ext-host
 
 %install
 install -D -m 0755 target/release/heronite-rs %{buildroot}%{_bindir}/heronite-rs
 # Found next to heronite-rs by the Epic page.
 install -D -m 0755 target/release/heronite-epic-login \
   %{buildroot}%{_bindir}/heronite-epic-login
+# Runs general extensions; found next to heronite-rs by the extension supervisor.
+install -D -m 0755 target/release/heronite-ext-host \
+  %{buildroot}%{_bindir}/heronite-ext-host
 
 install -D -m 0644 packaging/linux/app.heronite.Heronite.desktop \
   %{buildroot}%{_datadir}/applications/app.heronite.Heronite.desktop
@@ -112,6 +116,7 @@ appstreamcli validate --no-net %{buildroot}%{_metainfodir}/app.heronite.Heronite
 %license LICENSE licenses/
 %doc THIRD-PARTY-NOTICES.md
 %{_bindir}/heronite-rs
+%{_bindir}/heronite-ext-host
 %{_datadir}/applications/app.heronite.Heronite.desktop
 %{_datadir}/icons/hicolor/256x256/apps/app.heronite.Heronite.png
 %{_metainfodir}/app.heronite.Heronite.metainfo.xml
@@ -121,6 +126,12 @@ appstreamcli validate --no-net %{buildroot}%{_metainfodir}/app.heronite.Heronite
 %{_bindir}/heronite-epic-login
 
 %changelog
+* Sat Dec 05 2026 boobaa <xenialv7@gmail.com> - 2.1.0-1
+- Update to 2.1.0
+- Add extensions, with Steam News, Boot Video and Library Exporter
+- Add itch.io library import and GOG play session sync
+- Add Apollo support and console mode filters
+
 * Mon Nov 30 2026 boobaa <xenialv7@gmail.com> - 2.0.0-1
 - Update to 2.0.0
 - Add community add-ons, desktop themes, and shareable console themes
