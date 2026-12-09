@@ -15,7 +15,7 @@
 # is the way to update.
 
 Name:           dbdelve
-Version:        0.8.0
+Version:        0.8.1
 Release:        1%{?dist}
 Summary:        Fast, native, multi-engine database client
 
@@ -111,6 +111,11 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/icons/hicolor/*/apps/%{name}.png
 
 %changelog
+* Wed Dec 09 2026 boobaa <xenialv7@gmail.com> - 0.8.1-1
+- Update to 0.8.1
+- Add explorer database filter, users/roles, transactions, and SOCKS5/HTTP proxy support
+- Fix MySQL/MSSQL compatibility, grid scroll/copy/delete, and Linux window frame theming
+
 * Mon Nov 30 2026 boobaa <xenialv7@gmail.com> - 0.8.0-1
 - Update to 0.8.0
 - Multi-connection explorer sidebar, file-backed query tabs, and schema SQL export
