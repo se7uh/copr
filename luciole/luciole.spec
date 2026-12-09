@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           luciole
-Version:        1.0.0
+Version:        1.1.0
 Release:        1%{?dist}
 Summary:        Native Wayland file manager using Noctalia rendering and controls
 
@@ -53,6 +53,7 @@ Requires:       hicolor-icon-theme
 Recommends:     adwaita-icon-theme
 Recommends:     glycin-loaders
 Recommends:     gvfs-smb
+Recommends:     gvfs-afc
 Recommends:     ffmpegthumbnailer
 Recommends:     poppler-utils
 Recommends:     7zip
@@ -115,5 +116,10 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/dev.noctalia.luciole-
 %{_datadir}/fish/vendor_completions.d/%{name}.fish
 
 %changelog
+* Wed Dec 09 2026 boobaa <xenialv7@gmail.com> - 1.1.0-1
+- Update to 1.1.0
+- Add date/time format preferences, selectable preview text, and archive drag-out
+- Add optional gvfs-afc recommendation for iOS device transfers and GCC 14 build fix
+
 * Tue Dec 08 2026 boobaa <xenialv7@gmail.com> - 1.0.0-1
 - Initial package for Fedora COPR
