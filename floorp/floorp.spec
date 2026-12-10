@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           floorp
-Version:        12.21.4
+Version:        12.21.5
 Release:        1%{?dist}
 Summary:        Floorp Web Browser
 
@@ -116,6 +116,11 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/icons/hicolor/*/apps/%{name}.png
 
 %changelog
+* Thu Dec 10 2026 boobaa <xenialv7@gmail.com> - 12.21.5-1
+- Update to 12.21.5
+- Fix horizontal wheel direction when scrolling through tabs
+- Stabilize panel-sidebar resize geometry, downloads panel zoom, statusbar placements, and tab bar first paint
+
 * Fri Dec 04 2026 boobaa <xenialv7@gmail.com> - 12.21.4-1
 - Update to 12.21.4
 - Add remote notification infobar system and improve dark infobar contrast
