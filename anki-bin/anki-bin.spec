@@ -13,7 +13,7 @@
 %global __requires_exclude_from ^%{_libdir}/%{name}/.*$
 
 Name:           anki-bin
-Version:        26.09.5
+Version:        26.11
 Release:        1%{?dist}
 Summary:        Powerful, intelligent flash cards (precompiled binary release)
 
@@ -117,6 +117,11 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/anki.desktop
 %{_mandir}/man1/anki.1*
 
 %changelog
+* Thu Dec 10 2026 boobaa <xenialv7@gmail.com> - 26.11-1
+- Update to 26.11
+- Fix UI size preference, duplicate media filename casing, and image occlusion toolbar scrolling
+- Improve browser selection performance and add {{type:ci:}} filter and numerical range search syntax
+
 * Fri Dec 04 2026 boobaa <xenialv7@gmail.com> - 26.09.5-1
 - Update to 26.09.5
 - Security fix: warn when clicking links with dangerous URL schemes in shared deck popups (GHSA-3rcg-pf7w-gcx9)
