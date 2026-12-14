@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           ab-download-manager
-Version:        1.11.4
+Version:        1.12.0
 Release:        1%{?dist}
 Summary:        A Download Manager that speeds up your downloads
 
@@ -64,6 +64,12 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/icons/hicolor/512x512/apps/%{name}.png
 
 %changelog
+* Sun Dec 13 2026 boobaa <xenialv7@gmail.com> - 1.12.0-1
+- Update to 1.12.0
+- Add DeepLink support and improve checksum input handling
+- Fix crash when using Open With on Linux and prevent download file corruption on storage disconnect
+- Prevent duplicate Add Downloads dialogs from browser integration and update translations
+
 * Wed Nov 04 2026 boobaa <xenialv7@gmail.com> - 1.11.4-1
 - Update to 1.11.4
 - Add QR code support for sharing and scanning download links
