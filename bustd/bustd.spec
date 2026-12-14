@@ -1,3 +1,4 @@
+%global debug_package %{nil}
 %global rust_toolchain rust >= 1.56.0
 
 Name:           bustd
