@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           scrcpy
-Version:        5.0.1
+Version:        5.1
 Release:        1%{?dist}
 Summary:        Display and control your Android device
 
@@ -63,5 +63,11 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}-console.deskt
 %{_mandir}/man1/%{name}.1*
 
 %changelog
+* Sun Dec 13 2026 boobaa <xenialv7@gmail.com> - 5.1-1
+- Update to 5.1
+- Add --vd-name for custom virtual display names and show display details in --list-displays
+- Express window size in physical pixels and prepend config packet to every key frame
+- Fix launching apps on new display on Android 17+, manual rotation, and hardware decoding fallback
+
 * Thu Oct 08 2026 boobaa <xenialv7@gmail.com> - 5.0.1-1
 - Initial package for Fedora COPR
