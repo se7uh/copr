@@ -13,7 +13,7 @@
 %undefine _auto_set_build_flags
 
 Name:           heronite
-Version:        2.1.0
+Version:        2.2.0
 Release:        1%{?dist}
 Summary:        Fast native game launcher for Steam, Epic, GOG, emulators and more
 
@@ -126,6 +126,12 @@ appstreamcli validate --no-net %{buildroot}%{_metainfodir}/app.heronite.Heronite
 %{_bindir}/heronite-epic-login
 
 %changelog
+* Sun Dec 13 2026 boobaa <xenialv7@gmail.com> - 2.2.0-1
+- Update to 2.2.0
+- Add MAKO FG frame generation, simplified gamescope settings, and Nix flake
+- Add GOG game version picker, full Ubisoft Connect & Playnite library imports
+- Add Russian and Turkish translations, AVIF image support, and new official extensions
+
 * Sat Dec 05 2026 boobaa <xenialv7@gmail.com> - 2.1.0-1
 - Update to 2.1.0
 - Add extensions, with Steam News, Boot Video and Library Exporter
