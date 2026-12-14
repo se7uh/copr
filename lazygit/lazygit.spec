@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           lazygit
-Version:        0.67.0
+Version:        0.68.0
 Release:        1%{?dist}
 Summary:        Simple terminal UI for git commands
 
@@ -24,6 +24,7 @@ export CGO_CPPFLAGS="%{optflags}"
 export CGO_CFLAGS="%{optflags}"
 export CGO_CXXFLAGS="%{optflags}"
 export GOFLAGS="-buildmode=pie -trimpath -modcacherw"
+export GOTOOLCHAIN=auto
 
 go build \
     -ldflags "\
@@ -44,6 +45,12 @@ install -D -p -m 0755 lazygit %{buildroot}%{_bindir}/%{name}
 %{_bindir}/%{name}
 
 %changelog
+* Sun Dec 13 2026 boobaa <xenialv7@gmail.com> - 0.68.0-1
+- Update to 0.68.0
+- Add line blame feature ("Show origin of line" and --blame / --listen / --server / --line-range)
+- Remove 300-commit limit with background loading and cut long vertical commit graph lines
+- Improve large repo performance, memory usage, and offer commit-graph generation
+
 * Fri Dec 04 2026 boobaa <xenialv7@gmail.com> - 0.67.0-1
 - Update to 0.67.0
 - Improve bisecting, stacked branch navigation, and git am / squash merge handling
