@@ -15,7 +15,7 @@
 # is the way to update.
 
 Name:           dbdelve
-Version:        0.8.1
+Version:        0.8.2
 Release:        1%{?dist}
 Summary:        Fast, native, multi-engine database client
 
@@ -111,6 +111,11 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/icons/hicolor/*/apps/%{name}.png
 
 %changelog
+* Wed Dec 16 2026 boobaa <xenialv7@gmail.com> - 0.8.2-1
+- Update to 0.8.2
+- Add TLS client certificates, About dialog, JSON grid view, and multi-schema ER diagrams
+- Open SQLite/DuckDB files from the desktop; Redis key tree and column comments
+
 * Wed Dec 09 2026 boobaa <xenialv7@gmail.com> - 0.8.1-1
 - Update to 0.8.1
 - Add explorer database filter, users/roles, transactions, and SOCKS5/HTTP proxy support
