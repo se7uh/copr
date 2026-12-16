@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           luciole
-Version:        1.1.0
+Version:        1.2.0
 Release:        1%{?dist}
 Summary:        Native Wayland file manager using Noctalia rendering and controls
 
@@ -116,6 +116,11 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/dev.noctalia.luciole-
 %{_datadir}/fish/vendor_completions.d/%{name}.fish
 
 %changelog
+* Wed Dec 16 2026 boobaa <xenialv7@gmail.com> - 1.2.0-1
+- Update to 1.2.0
+- Sidebar drive mounting, rclone copy support, and archive navigation improvements
+- Add Polish translation; encrypted 7z now works with compatible p7zip
+
 * Wed Dec 09 2026 boobaa <xenialv7@gmail.com> - 1.1.0-1
 - Update to 1.1.0
 - Add date/time format preferences, selectable preview text, and archive drag-out
