@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           floorp
-Version:        12.21.5
+Version:        12.21.6
 Release:        1%{?dist}
 Summary:        Floorp Web Browser
 
@@ -116,6 +116,10 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/icons/hicolor/*/apps/%{name}.png
 
 %changelog
+* Thu Dec 17 2026 boobaa <xenialv7@gmail.com> - 12.21.6-1
+- Update to 12.21.6
+- Security update: Firefox 162.0.1 runtime, fix CVE-2026-151049 (high impact)
+
 * Thu Dec 10 2026 boobaa <xenialv7@gmail.com> - 12.21.5-1
 - Update to 12.21.5
 - Fix horizontal wheel direction when scrolling through tabs
