@@ -2,7 +2,7 @@
 %global toolchain clang
 
 Name:           lsfg-vk
-Version:        2.0.0
+Version:        2.1.0
 Release:        1%{?dist}
 Summary:        Lossless Scaling Frame Generation on Linux
 
@@ -12,7 +12,7 @@ Summary:        Lossless Scaling Frame Generation on Linux
 License:        CC-BY-NC-ND-4.0 AND Apache-2.0 AND MIT
 URL:            https://lsfg-vk.dev/
 # cgit only serves .tar.xz snapshots.
-# sha256: abb688feac00d50f9e59dabb2476998bc1d3f0290fb971407d49cba26dd44b3b
+# sha256: f07c82b2bb58c65c0e4053529f430de44bd1c3f46f5915d82f38797ea5aff784
 Source0:        https://git.lsfg-vk.dev/lsfg-vk/snapshot/lsfg-vk-%{version}.tar.xz
 
 BuildRequires:  clang
@@ -78,5 +78,10 @@ grep -qF '%{version}' %{buildroot}%{_bindir}/lsfg-vk-cli
 %{_datadir}/icons/hicolor/256x256/apps/gay.pancake.lsfg-vk-ui.png
 
 %changelog
+* Tue Dec 22 2026 boobaa <xenialv7@gmail.com> - 2.1.0-1
+- Update to 2.1.0
+- Add LSFG 4.0 pipeline and model configuration option
+- Add color management support, MangoHud integration header, and UI/layer fixes
+
 * Wed Nov 11 2026 boobaa <xenialv7@gmail.com> - 2.0.0-1
 - Initial package for Fedora COPR
