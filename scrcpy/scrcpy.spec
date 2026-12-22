@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           scrcpy
-Version:        5.1
+Version:        5.2
 Release:        1%{?dist}
 Summary:        Display and control your Android device
 
@@ -63,6 +63,11 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}-console.deskt
 %{_mandir}/man1/%{name}.1*
 
 %changelog
+* Wed Dec 23 2026 boobaa <xenialv7@gmail.com> - 5.2-1
+- Update to 5.2
+- Add opt-in --vd-desktop-mode for virtual displays
+- Fix Quest 1 capture and bash/zsh completion scripts
+
 * Sun Dec 13 2026 boobaa <xenialv7@gmail.com> - 5.1-1
 - Update to 5.1
 - Add --vd-name for custom virtual display names and show display details in --list-displays
