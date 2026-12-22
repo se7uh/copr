@@ -9,7 +9,7 @@
 %global nmhost_manifest com.misterdownloadmanager.host.json
 
 Name:           misterdownloadmanager
-Version:        0.6.0
+Version:        0.6.1
 Release:        1%{?dist}
 Summary:        Download manager that speeds up downloads with several connections
 
@@ -186,6 +186,11 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 /usr/lib64/mozilla/native-messaging-hosts/%{nmhost_manifest}
 
 %changelog
+* Mon Dec 21 2026 boobaa <xenialv7@gmail.com> - 0.6.1-1
+- Update to 0.6.1
+- Skip missing HLS/DASH segments like yt-dlp, fix Linux browser LD_PRELOAD crash
+- Update translations and torrent/extension fixes
+
 * Mon Dec 14 2026 boobaa <xenialv7@gmail.com> - 0.6.0-1
 - Update to 0.6.0
 - Install symbolic tray icon (misterdownloadmanager-symbolic.svg)
