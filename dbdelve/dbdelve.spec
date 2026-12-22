@@ -15,7 +15,7 @@
 # is the way to update.
 
 Name:           dbdelve
-Version:        0.8.2
+Version:        0.9.0
 Release:        1%{?dist}
 Summary:        Fast, native, multi-engine database client
 
@@ -111,6 +111,12 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/icons/hicolor/*/apps/%{name}.png
 
 %changelog
+* Wed Dec 23 2026 boobaa <xenialv7@gmail.com> - 0.9.0-1
+- Update to 0.9.0
+- Add MCP agent access (dbdelve mcp), Kubernetes port forwarding, and Google Cloud SQL proxy support
+- Add spatial map views, MongoDB Atlas AWS IAM login, and HTML table export
+- Replace app icon with the Dive design; SSH password login and system theme colors
+
 * Wed Dec 16 2026 boobaa <xenialv7@gmail.com> - 0.8.2-1
 - Update to 0.8.2
 - Add TLS client certificates, About dialog, JSON grid view, and multi-schema ER diagrams
