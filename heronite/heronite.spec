@@ -13,7 +13,7 @@
 %undefine _auto_set_build_flags
 
 Name:           heronite
-Version:        2.2.0
+Version:        2.3.0
 Release:        1%{?dist}
 Summary:        Fast native game launcher for Steam, Epic, GOG, emulators and more
 
@@ -126,6 +126,12 @@ appstreamcli validate --no-net %{buildroot}%{_metainfodir}/app.heronite.Heronite
 %{_bindir}/heronite-epic-login
 
 %changelog
+* Mon Dec 21 2026 boobaa <xenialv7@gmail.com> - 2.3.0-1
+- Update to 2.3.0
+- Expanded extension API, Viewer Mode and PlayStation Library extensions
+- Achievement notices without overlay, Polish translation, and lower memory usage
+- Add OLED screen saver, Plan to Play games, and per-game store client settings
+
 * Sun Dec 13 2026 boobaa <xenialv7@gmail.com> - 2.2.0-1
 - Update to 2.2.0
 - Add MAKO FG frame generation, simplified gamescope settings, and Nix flake
