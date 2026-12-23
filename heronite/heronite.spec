@@ -13,7 +13,7 @@
 %undefine _auto_set_build_flags
 
 Name:           heronite
-Version:        2.3.0
+Version:        2.4.0
 Release:        1%{?dist}
 Summary:        Fast native game launcher for Steam, Epic, GOG, emulators and more
 
@@ -126,6 +126,12 @@ appstreamcli validate --no-net %{buildroot}%{_metainfodir}/app.heronite.Heronite
 %{_bindir}/heronite-epic-login
 
 %changelog
+* Wed Dec 23 2026 boobaa <xenialv7@gmail.com> - 2.4.0-1
+- Update to 2.4.0
+- Install emulators from Heronite, new Software page, and MangoHud settings
+- Steam DLC on game pages, grouped emulated-game library, and pinnable top bar
+- Half-star and out-of-100 ratings, and itch.io version picker
+
 * Mon Dec 21 2026 boobaa <xenialv7@gmail.com> - 2.3.0-1
 - Update to 2.3.0
 - Expanded extension API, Viewer Mode and PlayStation Library extensions
