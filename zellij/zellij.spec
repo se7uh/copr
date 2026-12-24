@@ -2,7 +2,7 @@
 %global rust_toolchain rust >= 1.95.0
 
 Name:           zellij
-Version:        0.46.1
+Version:        0.46.2
 Release:        1%{?dist}
 Summary:        A terminal workspace with batteries included
 
@@ -96,6 +96,11 @@ appstreamcli validate --no-net %{buildroot}%{_metainfodir}/dev.zellij.Zellij.met
 %{_datadir}/fish/vendor_completions.d/%{name}.fish
 
 %changelog
+* Thu Dec 24 2026 boobaa <xenialv7@gmail.com> - 0.46.2-1
+- Update to 0.46.2
+- Patch release with fixes and small adjustments; zellij-tile-utils removed upstream
+- Built-in plugins now use built-in UI components; dependency upgrades (prost, kdl, png, glow)
+
 * Wed Nov 25 2026 boobaa <xenialv7@gmail.com> - 0.46.1-1
 - Update to 0.46.1
 - Add `zellij events` CLI command for subscribing to events from the CLI
