@@ -2,7 +2,7 @@
 %global rust_toolchain rust >= 1.93
 
 Name:           edit
-Version:        2.0.0
+Version:        2.1.0
 Release:        1%{?dist}
 Summary:        Simple editor inspired by the MS-DOS Editor
 
@@ -75,5 +75,11 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/com.microsoft.edit.de
 %{_mandir}/man1/%{name}.1*
 
 %changelog
+* Thu Dec 24 2026 boobaa <xenialv7@gmail.com> - 2.1.0-1
+- Update to 2.1.0
+- Syntax highlighting for 30 languages (was 14), ~40% faster highlighting
+- Auto-indent on Enter, scrollBeyondLastLine setting, -g/--goto replaces FILE:LINE syntax
+- Undo/redo, ICU freeze and large-file fixes; stdext merged into edit, lsh-bin removed
+
 * Sun Nov 22 2026 boobaa <xenialv7@gmail.com> - 2.0.0-1
 - Initial package for Fedora COPR
