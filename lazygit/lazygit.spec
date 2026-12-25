@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           lazygit
-Version:        0.68.0
+Version:        0.69.0
 Release:        1%{?dist}
 Summary:        Simple terminal UI for git commands
 
@@ -45,6 +45,12 @@ install -D -p -m 0755 lazygit %{buildroot}%{_bindir}/%{name}
 %{_bindir}/%{name}
 
 %changelog
+* Fri Dec 25 2026 boobaa <xenialv7@gmail.com> - 0.69.0-1
+- Update to 0.69.0
+- Builtin diff renderer, separate staged/unstaged sections in files panel
+- Fixed/improved whole-graph view with selectable branches, better branch logs
+- Blame improvements including merge-conflict hunks
+
 * Sun Dec 13 2026 boobaa <xenialv7@gmail.com> - 0.68.0-1
 - Update to 0.68.0
 - Add line blame feature ("Show origin of line" and --blame / --listen / --server / --line-range)
