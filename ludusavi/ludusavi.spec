@@ -1,8 +1,8 @@
 %global debug_package %{nil}
-%global rust_toolchain rust >= 1.80.0
+%global rust_toolchain rust >= 1.85.0
 
 Name:           ludusavi
-Version:        0.31.0
+Version:        0.32.1
 Release:        1%{?dist}
 Summary:        Tool for backing up your PC video game save data
 
@@ -14,6 +14,7 @@ BuildRequires:  gcc
 BuildRequires:  gcc-c++
 BuildRequires:  %{rust_toolchain}
 BuildRequires:  cargo
+BuildRequires:  cmake
 BuildRequires:  pkgconf-pkg-config
 BuildRequires:  gtk3-devel
 BuildRequires:  libxcb-devel
@@ -39,6 +40,8 @@ Features:
 %autosetup
 # Remove deprecated Encoding key from desktop file to satisfy desktop-file-validate
 sed -i '/^Encoding=/d' assets/linux/com.mtkennerly.%{name}.desktop
+# GameTool is not a registered category in desktop-file-utils before rawhide
+sed -i 's/GameTool;//' assets/linux/com.mtkennerly.%{name}.desktop
 
 %build
 cargo build --release %{?_smp_flags}
@@ -88,5 +91,13 @@ appstreamcli validate --no-net %{buildroot}%{_metainfodir}/com.mtkennerly.%{name
 %{_datadir}/zsh/site-functions/_%{name}
 
 %changelog
+* Fri Dec 25 2026 boobaa <xenialv7@gmail.com> - 0.32.1-1
+- Update to 0.32.1
+- Experimental Wine prefix path translation, Faugus and new Epic launcher support
+- Automatic backup watch mode (ludusavi watch), validate command, system tray support
+- Safer backup/restore validation and many rclone/cloud sync fixes
+- Edition 2024 (Rust >= 1.85); aws-lc via reqwest/rustls needs cmake at build time
+- 0.32.1 fixes Linux compilation failure when building with Cargo.lock
+
 * Mon Oct 12 2026 boobaa <xenialv7@gmail.com> - 0.31.0-1
 - Initial package for Fedora COPR
